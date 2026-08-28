@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+    color: #3e3e3e;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.container, nav, form, table {
+    width: 100%;
+    max-width: 900px;
+}
+
+
+h1 {
+    color: #ea1d2c;
+    font-size: 28px;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ea1d2c;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+h3 {
+    color: #555;
+    margin: 15px 0 10px 0;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #666;
+}
+
+
+a {
+    color: #ea1d2c;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #b81320;
+    text-decoration: underline;
+}
+
+/* Menu principal na index.php */
+nav {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-top: 15px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    background-color: #fafafa;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+nav li strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #222;
+    font-size: 16px;
+}
+
+
+form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #444;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+input:focus, 
+select:focus, 
+textarea:focus {
+    border-color: #ea1d2c;
+    box-shadow: 0 0 0 2px rgba(234, 29, 44, 0.1);
+}
+
+/* Botões */
+button, input[type="submit"] {
+    background-color: #ea1d2c;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #c61825;
+}
+
+
+table {
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #ea1d2c;
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+tr {
+    border-bottom: 1px solid #eee;
+}
+
+tr:last-child {
+    border-bottom: none;
+}
+
+tr:hover {
+    background-color: #fff5f5;
+}
+
+/* Botões/Links de Ações na Tabela */
+td a {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+td a[href*="editar"] {
+    background-color: #e7f0ff;
+    color: #0056b3;
+}
+
+td a[href*="editar"]:hover {
+    background-color: #d0e2ff;
+    text-decoration: none;
+}
+
+td a[href*="excluir"] {
+    background-color: #ffe5e7;
+    color: #c61825;
+}
+
+td a[href*="excluir"]:hover {
+    background-color: #ffd0d4;
+    text-decoration: none;
+}
+
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 15px 0;
+    width: 100%;
+    max-width: 900px;
+}
