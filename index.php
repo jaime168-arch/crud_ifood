@@ -1,8 +1,10 @@
 <?php
-=
+// Ativa erros para ajudar no desenvolvimento
+ini_set('display_errors', 1);
+error_reporting(E_ALL);
+
 require_once 'infra/conexao.php';
 ?>
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -12,8 +14,8 @@ require_once 'infra/conexao.php';
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-    <h1>Painel de Gerenciamento - iFood</h1>
-    <p>Status da Conexão: <strong><?= isset($conn) ? 'Conectado ao Banco de Dados' : 'Erro de Conexão' ?></strong></p>
+    <h1>🛵 Painel de Gerenciamento - iFood</h1>
+    <p>Status da Conexão: <strong><?php echo isset($conn) ? 'Conectado ao Banco de Dados' : 'Erro de Conexão'; ?></strong></p>
     <hr>
 
     <nav>
