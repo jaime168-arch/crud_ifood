@@ -14,7 +14,7 @@ require_once 'infra/conexao.php';
     <link rel="stylesheet" href="style/style.css">
 </head>
 <body>
-    <h1>🛵 Painel de Gerenciamento - iFood</h1>
+    <h1>Painel de Gerenciamento - iFood</h1>
     <p>Status da Conexão: <strong><?php echo isset($conn) ? 'Conectado ao Banco de Dados' : 'Erro de Conexão'; ?></strong></p>
     <hr>
 
